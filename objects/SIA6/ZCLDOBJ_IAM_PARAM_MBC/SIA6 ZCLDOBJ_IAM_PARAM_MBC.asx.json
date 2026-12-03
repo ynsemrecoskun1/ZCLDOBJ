@@ -22,7 +22,72 @@
     "CREATE_USER":"SAP_CUSTOMER",
     "CREATE_TIMESTAMP":"+020250911130321",
     "CHANGE_USER":"SAP_CUSTOMER",
-    "CHANGE_TIMESTAMP":"+020250911130338"
+    "CHANGE_TIMESTAMP":"+020261203145148",
+    "RTYPE_MIG_STATUS":""
+   }
+  ]
+ },
+ {
+  "table":"APS_IAM_W_APPAUI",
+  "data":
+  [
+   {
+    "APP_ID":"ZCLDOBJ_IAM_PARAM_MBC",
+    "UUID":"+hY+u89+H+G75SIXUAutAA==",
+    "AUTH_OBJECT":"S_TABU_NAM",
+    "AUTH_OBJECT_INST_ID":1,
+    "IBS_SOURCE":"",
+    "STATUS":"U",
+    "INACTIVE":"",
+    "COPIED":"",
+    "IBS_SOURCE_TYPE":""
+   }
+  ]
+ },
+ {
+  "table":"APS_IAM_W_APPAUO",
+  "data":
+  [
+   {
+    "APP_ID":"ZCLDOBJ_IAM_PARAM_MBC",
+    "AUTH_OBJECT":"S_TABU_NAM",
+    "STATUS":"U"
+   }
+  ]
+ },
+ {
+  "table":"APS_IAM_W_APPAUV",
+  "data":
+  [
+   {
+    "APP_ID":"ZCLDOBJ_IAM_PARAM_MBC",
+    "UUID":"+hY+u89+H+G75SIXUAvNAA==",
+    "PARENT_ID":"+hY+u89+H+G75SIXUAutAA==",
+    "FIELD":"ACTVT",
+    "LOW_VALUE":"03",
+    "HIGH_VALUE":"",
+    "STATUS":"U",
+    "COPIED":""
+   },
+   {
+    "APP_ID":"ZCLDOBJ_IAM_PARAM_MBC",
+    "UUID":"+hY+u89+H+G75SIXUAvtAA==",
+    "PARENT_ID":"+hY+u89+H+G75SIXUAutAA==",
+    "FIELD":"ACTVT",
+    "LOW_VALUE":"02",
+    "HIGH_VALUE":"",
+    "STATUS":"U",
+    "COPIED":""
+   },
+   {
+    "APP_ID":"ZCLDOBJ_IAM_PARAM_MBC",
+    "UUID":"+hY+u89+H+G75SIXUAwNAA==",
+    "PARENT_ID":"+hY+u89+H+G75SIXUAutAA==",
+    "FIELD":"TABLE",
+    "LOW_VALUE":"ZI_PARAMETERVALUETABLE",
+    "HIGH_VALUE":"",
+    "STATUS":"U",
+    "COPIED":""
    }
   ]
  },
